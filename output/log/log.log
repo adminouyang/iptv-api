@@ -15890,3 +15890,65 @@
 2026-12-07T03:19:44+00:00 INFO    [run=016b4db66c394f84a035656e9c81eda1 phase=statistics event=statistics.finished] 频道统计完成：测试 2450，有效 316
 2026-12-07T03:19:44+00:00 INFO    [run=016b4db66c394f84a035656e9c81eda1 phase=complete event=run.summary] 更新摘要
 2026-12-07T03:19:44+00:00 INFO    [run=016b4db66c394f84a035656e9c81eda1 phase=complete event=run.finished] 更新完成！总耗时：21:32
+2026-12-07T23:30:13+00:00 INFO    [event=application.started] IPTV-API 版本: 3.0.0 (构建时间: 2026-08-07 11:45:59)
+2026-12-07T23:30:14+00:00 INFO    [event=version.available] 发现新版本：当前 3.0.0，最新 3.1.0，请访问 https://github.com/Guovin/iptv-api/releases/tag/3.1.0
+2026-12-07T23:30:14+00:00 INFO    [phase=prepare event=network.ipv6.checking] 🛜 正在检查当前网络是否支持IPv6...
+2026-12-07T23:30:14+00:00 WARNING [phase=prepare event=network.ipv6.unsupported] 当前网络不支持IPv6，别担心，IPv6的结果会被保存下来
+2026-12-07T23:30:14+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=prepare event=run.started] 性能模式: auto → balance，可用资源: 4.0 CPU / 15.61 GB，并发: 测速 8、媒体探测 2、源抓取 8
+2026-12-07T23:30:14+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=prepare event=channels.catalog_loaded] 频道目录已加载：白名单 0，黑名单 4，台标 21
+2026-12-07T23:30:14+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=fetch event=sources.subscribe.summary] 订阅源数量：7，订阅白名单数量：0，停用地址数量：12，有效总数量：7
+2026-12-07T23:30:14+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=fetch event=progress.started] 正在进行获取订阅源  0/7
+2026-12-07T23:30:14+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=fetch event=sources.epg.summary] EPG源数量：0，EPG白名单数量：0，停用地址数量：1，有效总数量：0
+2026-12-07T23:30:15+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=fetch event=progress.updated] 正在进行获取订阅源  1/7 (14%)  剩余 6
+2026-12-07T23:30:15+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=fetch event=progress.updated] 正在进行获取订阅源  2/7 (28%)  剩余 5
+2026-12-07T23:30:15+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=fetch event=progress.updated] 正在进行获取订阅源  3/7 (42%)  剩余 4
+2026-12-07T23:30:16+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=fetch event=progress.updated] 正在进行获取订阅源  4/7 (57%)  剩余 3
+2026-12-07T23:30:16+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=fetch event=progress.updated] 正在进行获取订阅源  5/7 (71%)  剩余 2
+2026-12-07T23:30:16+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=fetch event=progress.updated] 正在进行获取订阅源  6/7 (85%)  剩余 1
+2026-12-07T23:30:17+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=fetch event=progress.updated] 正在进行获取订阅源  7/7 (100%)  剩余 0
+2026-12-07T23:30:17+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=fetch event=sources.subscribe.finished] 订阅源: ✅ 有效地址数量：7，⛔ 停用地址数量：0
+2026-12-07T23:30:17+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=fetch event=progress.finished] 正在进行获取订阅源  7/7  未匹配 10000
+2026-12-07T23:31:25+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=aggregate event=channels.aggregated] 频道数据聚合完成：2063 个频道，4306 个接口（IPv4 2474 / IPv6 1832）
+2026-12-07T23:31:25+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=speed_test.planned] 总接口数量: 4043, 需要进行测速的接口数量: 2288
+2026-12-07T23:31:25+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.started] 测速  0/2288
+2026-12-07T23:31:26+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1/2288 (0%)  有效 1  失败 0  CCTV1
+2026-12-07T23:31:57+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  81/2288 (3%)  有效 18  失败 63  CCTV4
+2026-12-07T23:32:27+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  166/2288 (7%)  有效 32  失败 134  CCTV5+
+2026-12-07T23:32:58+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  245/2288 (10%)  有效 52  失败 193  CCTV9
+2026-12-07T23:33:28+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  323/2288 (14%)  有效 65  失败 258  CCTV12
+2026-12-07T23:33:58+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  403/2288 (17%)  有效 82  失败 321  CCTV15
+2026-12-07T23:34:28+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  484/2288 (21%)  有效 101  失败 383  CETV3
+2026-12-07T23:34:58+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  560/2288 (24%)  有效 136  失败 424  CGTN阿语
+2026-12-07T23:35:29+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  611/2288 (26%)  有效 141  失败 470  高清大片
+2026-12-07T23:35:59+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  683/2288 (29%)  有效 169  失败 514  东方卫视
+2026-12-07T23:36:29+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  760/2288 (33%)  有效 196  失败 564  安徽卫视
+2026-12-07T23:37:00+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  830/2288 (36%)  有效 214  失败 616  东南卫视
+2026-12-07T23:37:30+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  929/2288 (40%)  有效 243  失败 686  厦门卫视
+2026-12-07T23:38:00+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1012/2288 (44%)  有效 265  失败 747  河北卫视
+2026-12-07T23:38:31+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1086/2288 (47%)  有效 282  失败 804  吉林卫视
+2026-12-07T23:39:01+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1177/2288 (51%)  有效 304  失败 873  青海卫视
+2026-12-07T23:39:31+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1249/2288 (54%)  有效 324  失败 925  海南卫视
+2026-12-07T23:40:03+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1346/2288 (58%)  有效 354  失败 992  华数动画
+2026-12-07T23:40:33+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1389/2288 (60%)  有效 358  失败 1031  军旅剧场
+2026-12-07T23:41:03+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1422/2288 (62%)  有效 358  失败 1064  潮妈辣婆
+2026-12-07T23:41:33+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1452/2288 (63%)  有效 358  失败 1094  超级电视剧
+2026-12-07T23:42:03+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1499/2288 (65%)  有效 364  失败 1135  北京卡酷少儿
+2026-12-07T23:42:33+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1559/2288 (68%)  有效 382  失败 1177  乐游
+2026-12-07T23:43:04+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1610/2288 (70%)  有效 395  失败 1215  广东珠江
+2026-12-07T23:43:34+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1671/2288 (73%)  有效 415  失败 1256  大湾区卫视
+2026-12-07T23:44:05+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1717/2288 (75%)  有效 431  失败 1286  广西新闻
+2026-12-07T23:44:36+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1755/2288 (76%)  有效 444  失败 1311  河北都市
+2026-12-07T23:45:07+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1803/2288 (78%)  有效 453  失败 1350  青田电视台
+2026-12-07T23:45:37+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1844/2288 (80%)  有效 456  失败 1388  平湖新闻综合
+2026-12-07T23:46:07+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1886/2288 (82%)  有效 466  失败 1420  吉林都市
+2026-12-07T23:46:38+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  1939/2288 (84%)  有效 480  失败 1459  凤凰资讯
+2026-12-07T23:47:09+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  2053/2288 (89%)  有效 506  失败 1547  五星体育
+2026-12-07T23:47:39+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  2117/2288 (92%)  有效 515  失败 1602  济公游记
+2026-12-07T23:48:09+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  2162/2288 (94%)  有效 523  失败 1639  快乐垂钓
+2026-12-07T23:48:40+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.updated] 测速  2216/2288 (96%)  有效 548  失败 1668  电影_镖行天下
+2026-12-07T23:49:10+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=speed_test.artifacts_written] 测速明细已写入 output/log/speed_test.log，有效结果已写入 output/log/result.log
+2026-12-07T23:49:10+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=speed_test event=progress.finished] 测速  2288/2288  有效 568  失败 1714
+2026-12-07T23:49:10+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=output event=output.written] 结果文件生成完成：更新 3 个文件
+2026-12-07T23:49:10+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=statistics event=statistics.finished] 频道统计完成：测试 2282，有效 568
+2026-12-07T23:49:10+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=complete event=run.summary] 更新摘要
+2026-12-07T23:49:10+00:00 INFO    [run=a8da233d36a942fdb20f43389c984995 phase=complete event=run.finished] 更新完成！总耗时：18:56
